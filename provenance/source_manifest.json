@@ -1,0 +1,108 @@
+{
+  "baseline": "al-onthefly-molecule-v2-colo27",
+  "baseline_folder_url": "https://drive.google.com/drive/folders/1-a2jQ5tzcO4oGEkM8hYIU3eH-q6YJbOP",
+  "audit_folder_url": "https://drive.google.com/drive/folders/1u_h0JhZYtm0RjY_Mbv07H4jF56CgbOdz",
+  "original_source_files": [
+    {
+      "name": "a848_unimol_extract.py",
+      "drive_id": "10FvYu3-_UCnWg2vyqVLwyOs-E-gzZVbX",
+      "sha256": "58aca9eb912b5ab89e9017ed012053484e0d9102aa0d2c2b33adce237a7d9fee",
+      "size": 14193,
+      "group": "colo27_v2",
+      "source_url": "https://drive.google.com/file/d/10FvYu3-_UCnWg2vyqVLwyOs-E-gzZVbX/view"
+    },
+    {
+      "name": "a848_unimol_1p1b_extract.py",
+      "drive_id": "1wBZdwrYSdccbUZUN86ZqSAaa65qUo81-",
+      "sha256": "2df9a34a57a09edd5092da2ec2e74589a39c356f3307434983bd11f5461c5e6e",
+      "size": 15537,
+      "group": "colo27_v2",
+      "source_url": "https://drive.google.com/file/d/1wBZdwrYSdccbUZUN86ZqSAaa65qUo81-/view"
+    },
+    {
+      "name": "vanilla_direct.py",
+      "drive_id": "1rqUzQMrK-g6jPSrVVck_j-eYeM53SUFv",
+      "sha256": "aa6301c7df054ef6ca61dc63e9ac6728f8db99a05547a69ac03d866c6a050cab",
+      "size": 16863,
+      "group": "colo27_v2",
+      "source_url": "https://drive.google.com/file/d/1rqUzQMrK-g6jPSrVVck_j-eYeM53SUFv/view"
+    },
+    {
+      "name": "grover_infer.py",
+      "drive_id": "1Jshqo8uF8a1AteJJHQo2iNe8WMMUFM-p",
+      "sha256": "4f02f0ec40d1c9ff4a30b3a695974b77bfb2ea63f0a87070050e3a7b0876ba60",
+      "size": 11641,
+      "group": "colo27_v2",
+      "source_url": "https://drive.google.com/file/d/1Jshqo8uF8a1AteJJHQo2iNe8WMMUFM-p/view"
+    },
+    {
+      "name": "grover_features.py",
+      "drive_id": "1LQD954d0JRB_0l_0VAfPMptZPt6YmLH8",
+      "sha256": "253f611a9c9abb4359df7b4b145662945dc4b49d0b13cf096a0a322f63d6091a",
+      "size": 1931,
+      "group": "colo27_v2",
+      "source_url": "https://drive.google.com/file/d/1LQD954d0JRB_0l_0VAfPMptZPt6YmLH8/view"
+    },
+    {
+      "name": "unimol_audit.py",
+      "drive_id": "1ATAu--q1OdqT9UP5ORmY1R2zn83jQekM",
+      "sha256": "4f1adc214e133974b223027897dab018ee1efbe0f14472ccce937ee67fe0a540",
+      "size": 7671,
+      "group": "audit",
+      "source_url": "https://drive.google.com/file/d/1ATAu--q1OdqT9UP5ORmY1R2zn83jQekM/view"
+    },
+    {
+      "name": "molformer_audit.py",
+      "drive_id": "1skCqlUn6L9b2W77kREPTwc8DurAIhEte",
+      "sha256": "4af1019cbd9d840fe6998cb644783f114b107f5542760e31dc42bdd18210c20d",
+      "size": 8892,
+      "group": "audit",
+      "source_url": "https://drive.google.com/file/d/1skCqlUn6L9b2W77kREPTwc8DurAIhEte/view"
+    },
+    {
+      "name": "graphs_audit.py",
+      "drive_id": "1ov91M4h_nThvDuIm3RkBy36ueSSOzTty",
+      "sha256": "a8f1620e0253e8f249b817114c4a894db782323723284e3d5aefbdaf5b9d4a82",
+      "size": 5664,
+      "group": "audit",
+      "source_url": "https://drive.google.com/file/d/1ov91M4h_nThvDuIm3RkBy36ueSSOzTty/view"
+    },
+    {
+      "name": "molformer_guard.py",
+      "drive_id": "19sKHnDT5XHab8SJ7Ta4aRV9Q26mdJ3hd",
+      "sha256": "5bf9f8dc42692264840b57aa828e3d55095ad1ca377976d88b636928b8ab0c11",
+      "size": 2364,
+      "group": "audit",
+      "source_url": "https://drive.google.com/file/d/19sKHnDT5XHab8SJ7Ta4aRV9Q26mdJ3hd/view"
+    },
+    {
+      "name": "environments_audit.py",
+      "drive_id": "1o6vehkBMySJTmsWRamTx0XXzWFxXC6t4",
+      "sha256": "5c75982f031f484f7fe1db133fd8a9147fded0109cae67bfc3d655f68d397a73",
+      "size": 9231,
+      "group": "audit",
+      "source_url": "https://drive.google.com/file/d/1o6vehkBMySJTmsWRamTx0XXzWFxXC6t4/view"
+    }
+  ],
+  "scope": "Frozen inference only; no encoder retraining",
+  "mapping": {
+    "molformer.py": [
+      "colo27_v2/vanilla_direct.py:84-110,150-166",
+      "audit/molformer_audit.py",
+      "audit/molformer_guard.py"
+    ],
+    "unimol2.py": [
+      "colo27_v2/a848_unimol_extract.py:26-109,134-153",
+      "colo27_v2/a848_unimol_1p1b_extract.py:40-86",
+      "audit/unimol_audit.py"
+    ],
+    "grover.py": [
+      "colo27_v2/grover_infer.py:116-152",
+      "colo27_v2/grover_features.py",
+      "audit/graphs_audit.py",
+      "Official GROVER commit 40b6d97098e4508687912f3c05eca369fc2c6213"
+    ]
+  },
+  "historical_project_grover_checkpoint_sha256": "78bab62ed6106ce72029665f6cbe714c1db42430a1dd9ffb07ca9506a15a7e2f",
+  "note": "Source IDs are provenance only, not runtime dependencies. Private Drive access is not needed to run the independent package; official model assets are prepared separately."
+}

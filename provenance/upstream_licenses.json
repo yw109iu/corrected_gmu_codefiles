@@ -1,0 +1,17 @@
+[
+  {
+    "name": "GROVER-MIT.txt",
+    "source": "https://raw.githubusercontent.com/tencent-ailab/grover/40b6d97098e4508687912f3c05eca369fc2c6213/LICENSE",
+    "sha256": "3821935396817ce8873ad862b30cc8740e7b9ac21af892bfc8028a7fdf5eaf66"
+  },
+  {
+    "name": "Uni-Mol-MIT.txt",
+    "source": "https://raw.githubusercontent.com/deepmodeling/Uni-Mol/main/LICENSE",
+    "sha256": "86df9d01a4cde3773da9a8c895e5b1699aa19ff899e130a7d2421e25770a350c"
+  },
+  {
+    "name": "MolFormer-Apache-2.0.txt",
+    "source": "https://raw.githubusercontent.com/IBM/molformer/main/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+]

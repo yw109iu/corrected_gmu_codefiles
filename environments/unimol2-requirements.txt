@@ -1,0 +1,13 @@
+# Historical audit's UniMol profile used Python 3.10. Select the PyTorch wheel
+# for the target GPU/driver first; no CUDA wheel is forced by this text file.
+unimol-tools==0.1.3.post1
+numpy==1.26.4
+pandas==1.5.3
+scipy==1.13.1
+scikit-learn==1.5.2
+numba==0.60.0
+rdkit==2025.9.2
+huggingface-hub>=0.24,<1
+tqdm
+# The CPU-side version recipe is retained from environments_audit.py. A fresh
+# dependency resolve/installation in the target runtime is still required.

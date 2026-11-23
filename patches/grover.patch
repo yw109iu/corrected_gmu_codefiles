@@ -1,0 +1,13 @@
+diff --git a/grover/util/nn_utils.py b/grover/util/nn_utils.py
+--- a/grover/util/nn_utils.py
++++ b/grover/util/nn_utils.py
+@@ -93,4 +93,8 @@
+     :return:
+     """
+     neighbor = index_select_nd(feature, index)
+-    return neighbor.sum(dim=1)
++    padding_mask = index.eq(0).unsqueeze(-1)
++    return neighbor.masked_fill(padding_mask, 0).sum(dim=1)
++
++
++GROVER_PADDING_AGGREGATION_CONTRACT = "index_zero_masked_v1"

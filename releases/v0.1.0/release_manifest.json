@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "commit": "e729c26b14fab1fc60757e8e122110de9dd33e5f",
+  "source_files": 52,
+  "total_source_bytes": 259692,
+  "artifacts": [
+    {
+      "relative": "releases/v0.1.0/molecular-encoder-fixes-v0.1.0.bundle",
+      "size": 99328,
+      "sha256": "63e24358ff4b5a5f81958679537d5869a46b2827ff0eeaa28d489f697ec7c29f"
+    },
+    {
+      "relative": "releases/v0.1.0/molecular-encoder-fixes-v0.1.0.zip",
+      "size": 109363,
+      "sha256": "200ff10ca06760c4ff4287220c13758eceea4dd2a7e496276d0b398016347b8a"
+    },
+    {
+      "relative": "releases/v0.1.0/molecular_encoder_fixes-0.1.0-py3-none-any.whl",
+      "size": 42495,
+      "sha256": "63fb4eaeb48c0450778c6e5656453fe2ef8abfacf9307ae5fc2e9a1a569dfb27"
+    }
+  ]
+}

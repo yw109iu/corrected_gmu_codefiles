@@ -1,0 +1,183 @@
+{
+  "status": "passed",
+  "kind": "official_pretrained_checkpoint_real_cpu_end_to_end",
+  "synthetic_checkpoint": false,
+  "executed_at_utc": "2026-11-22T22:09:30.832076+00:00",
+  "checkpoint": {
+    "name": "GROVER_base from the official repository README",
+    "sha256": "47e095880d71baf29ea6f6253473cd56d5406213fa82959c6e14ea469e06b1de",
+    "size_bytes": 193589423,
+    "official_readme_url": "https://github.com/tencent-ailab/grover/blob/40b6d97098e4508687912f3c05eca369fc2c6213/README.md",
+    "official_download_url": "https://drive.google.com/file/d/1hiGwOzoRfbJQPWj0V_mtOffsqIIAMgjl/view",
+    "is_project_historical_checkpoint": false,
+    "historical_checkpoint_note": "Colo27 audit checkpoint SHA256 starts 78bab; this public base checkpoint is a different file. No historical migration equivalence is claimed."
+  },
+  "upstream": {
+    "repository": "https://github.com/tencent-ailab/grover",
+    "commit": "40b6d97098e4508687912f3c05eca369fc2c6213",
+    "working_tree_dirty_before_runtime_patch": false,
+    "patch_mode": "process-local explicit alias rebinding, no upstream file mutation"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "torch": "2.5.1+cpu",
+      "rdkit": "2026.9.2",
+      "descriptastorus": "2.8.0",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "six": "1.17.0"
+    },
+    "device": "cpu",
+    "torch_cuda_available": false,
+    "torch_cpu_threads": 2,
+    "isolation": "separate venv with system-site-packages; extra packages installed only into this venv"
+  },
+  "row_contract": {
+    "input_count": 8,
+    "valid_count": 6,
+    "invalid_count": 2,
+    "output_shape": [
+      8,
+      3400
+    ],
+    "pure_neural_shape": [
+      8,
+      3200
+    ],
+    "valid_mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "errors": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "ValueError: SMILES is invalid or contains no heavy atoms",
+      "ValueError: SMILES must be a nonempty string"
+    ],
+    "invalid_rows_all_nan": true,
+    "empty_shape": [
+      0,
+      3400
+    ],
+    "includes_single_heavy_atom_and_duplicate_smiles": true
+  },
+  "comparisons": {
+    "batch1_vs_batch3": {
+      "max_abs_error": 3.814697265625e-06,
+      "mean_abs_error": 9.138341292604238e-08,
+      "relative_l2_error": 1.827603808658055e-07,
+      "allclose_atol_1e-5_rtol_1e-5": true
+    },
+    "batch1_vs_batch8": {
+      "max_abs_error": 3.814697265625e-06,
+      "mean_abs_error": 7.979410785243518e-08,
+      "relative_l2_error": 1.6843671835430504e-07,
+      "allclose_atol_1e-5_rtol_1e-5": true
+    },
+    "duplicate_rows_0_and_5": {
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "relative_l2_error": 0.0,
+      "allclose_atol_1e-5_rtol_1e-5": true
+    },
+    "input_permutation_after_row_alignment": {
+      "max_abs_error": 3.814697265625e-06,
+      "mean_abs_error": 9.787607803660007e-08,
+      "relative_l2_error": 1.9057937662073456e-07,
+      "allclose_atol_1e-5_rtol_1e-5": true
+    },
+    "pure3200_vs_first3200_of3400": {
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "relative_l2_error": 0.0,
+      "allclose_atol_1e-5_rtol_1e-5": true
+    },
+    "fixed_full_model_controlled_plus5_neighbor_padding": {
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "relative_l2_error": 0.0,
+      "allclose_atol_1e-5_rtol_1e-5": true
+    },
+    "last200_matches_independent_rdkit2d_normalized": {
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "relative_l2_error": 0.0,
+      "allclose_atol_1e-5_rtol_1e-5": true
+    }
+  },
+  "padding_control": {
+    "native_neighbor_width": 4,
+    "added_zero_slots": 5,
+    "legacy_full_model_padding_difference": {
+      "max_abs_error": 1.5565581321716309,
+      "mean_abs_error": 0.05277704342613507,
+      "relative_l2_error": 0.08797306446370959,
+      "allclose_atol_1e-5_rtol_1e-5": false
+    },
+    "legacy_vs_fixed_at_native_width": {
+      "max_abs_error": 1.2720317840576172,
+      "mean_abs_error": 0.03583227620402073,
+      "relative_l2_error": 0.06417931710601264,
+      "allclose_atol_1e-5_rtol_1e-5": false
+    },
+    "fixed_padding_invariant_within_tolerance": true,
+    "legacy_padding_failure_exercised": true
+  },
+  "constructor_failures": {
+    "missing_learned_tensor_rejected": true,
+    "removed_tensor": "grover.encoders.edge_blocks.0.heads.0.mpn_q.W_h.weight",
+    "checkpoint_hash_mismatch_rejected": true
+  },
+  "encoder_metadata": {
+    "encoder": "grover",
+    "checkpoint_sha256": "47e095880d71baf29ea6f6253473cd56d5406213fa82959c6e14ea469e06b1de",
+    "repo_commit": "40b6d97098e4508687912f3c05eca369fc2c6213",
+    "device": "cpu",
+    "fingerprint_source": "both",
+    "hidden_size": 800,
+    "neural_dim": 3200,
+    "descriptor_dim": 200,
+    "output_dim": 3400,
+    "descriptor": "rdkit_2d_normalized",
+    "descriptor_nan_policy": "replace_nan_with_zero",
+    "padding_fix": "index_zero_masked_v1",
+    "all_model_tensors_verified": true,
+    "model_tensor_count": 107,
+    "checkpoint_model_tensor_count": 106,
+    "initialized_fixed_zero_constants": [
+      "readout.cached_zero_vector"
+    ],
+    "checkpoint_argument_defaults": {
+      "dropout": 0.0
+    },
+    "ignored_checkpoint_tensors": 0,
+    "batch_size": 1,
+    "input_count": 8
+  },
+  "timing": {
+    "load_wall_seconds": 1.8067460989996107,
+    "total_validation_wall_seconds": 5.441048789999513,
+    "interpretation": "small-sample validation timings only; not a throughput benchmark"
+  },
+  "boundaries": [
+    "No CUDA or GPU test",
+    "No EN50K/ENHITS extraction",
+    "No downstream AL/recall evaluation",
+    "No equivalence validation for the distinct historical Colo27 checkpoint",
+    "RDKit/descriptastorus versions differ from historical project versions; descriptor equivalence to historical environments is not claimed"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "release": "0.1.0",
+  "created_at_utc": "2026-11-22T22:16:03.184678+00:00",
+  "historical_audit_acceptance": "basic_pass_for_project_use",
+  "source_baseline": "Colo27 V2, cross-checked against frozen embedding audit",
+  "unit_tests": {
+    "tests": 47,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "passed": 47
+  },
+  "unit_test_environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "torch": "2.5.1+cpu",
+    "device": "cpu"
+  },
+  "real_checkpoint_cpu_smoke": {
+    "molformer_hf": {
+      "status": "passed",
+      "report_file": "molformer_cpu_smoke.json"
+    },
+    "unimol2_84m": {
+      "status": "passed_cpu_small_sample",
+      "report_file": "unimol2_84m_cpu_smoke.json"
+    },
+    "grover_public_base": {
+      "status": "passed",
+      "report_file": "grover_cpu_smoke.json"
+    }
+  },
+  "migration_equivalence": {
+    "molformer_hf": "passed_on_five_molecules_with_cpu_device_adaptation_only",
+    "unimol2_84m": "passed_on_five_molecules_with_identical_prepared_features",
+    "grover_historical_checkpoint": "pending; public base checkpoint differs from historical file"
+  },
+  "wheel": {
+    "filename": "molecular_encoder_fixes-0.1.0-py3-none-any.whl",
+    "sha256": "63fb4eaeb48c0450778c6e5656453fe2ef8abfacf9307ae5fc2e9a1a569dfb27",
+    "build": "passed",
+    "independent_installed_wheel_smoke": {
+      "passed": true,
+      "loaded_from_installed_wheel": true,
+      "working_directory_outside_source_checkout": true,
+      "model": "molformer_hf",
+      "rows": 5,
+      "dimensions": 768,
+      "successful_rows": 5,
+      "max_absolute_difference_vs_source_checkout": 0.0,
+      "mask_equal": true,
+      "retained_license_files": [
+        "molecular_encoder_fixes-0.1.0.dist-info/licenses/LICENSE",
+        "molecular_encoder_fixes-0.1.0.dist-info/licenses/THIRD_PARTY_NOTICES.md",
+        "molecular_encoder_fixes-0.1.0.dist-info/licenses/LICENSES/GROVER-MIT.txt",
+        "molecular_encoder_fixes-0.1.0.dist-info/licenses/LICENSES/MolFormer-Apache-2.0.txt",
+        "molecular_encoder_fixes-0.1.0.dist-info/licenses/LICENSES/Uni-Mol-MIT.txt"
+      ]
+    }
+  },
+  "independent_code_review": "Completed; systemic-error masking, backbone checkpoint completeness and missing six dependency fixed and re-reviewed",
+  "not_executed": [
+    "CUDA / GPU model validation",
+    "UniMol2 1.1B full checkpoint inference",
+    "Full historical 500-molecule audit rerun",
+    "New active-learning recall experiments"
+  ],
+  "limitations": [
+    "UniMol2 84M CPU smoke used Python 3.12/pandas 2.2.3 with an unmet legacy pandas<2 distribution constraint; this is a limited compatibility smoke, not a fully resolved deployment profile. Historical Python 3.10 environment recipe is retained.",
+    "UniMol2 uses original upstream random atom cropping for molecules over max_atoms; stable preprocessing requires no crop or identical prepared features.",
+    "GROVER public base weights are not asserted equivalent to the historical project checkpoint.",
+    "MolFormer first independent backend is Hugging Face only; legacy complete backend is not included."
+  ],
+  "source_and_notebook_checks": {
+    "passed": true,
+    "python_files_parsed": 20,
+    "notebook_code_cells_parsed": 21,
+    "issues": []
+  }
+}

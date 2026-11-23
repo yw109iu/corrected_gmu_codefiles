@@ -1,0 +1,120 @@
+{
+  "model": "molformer_hf",
+  "device": "cpu",
+  "fixture_smiles": [
+    "CCO",
+    "CCN",
+    "c1ccccc1",
+    "CC(=O)O",
+    "CCOC(=O)C"
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "torch": "2.5.1+cpu",
+    "numpy": "2.3.5",
+    "transformers": "4.44.2",
+    "huggingface_hub": "0.36.2"
+  },
+  "threads": 4,
+  "model_id": "ibm-research/MoLFormer-XL-both-10pct",
+  "revision": "7b12d946c181a37f6012b9dc3b002275de070314",
+  "checkpoint_sha256": "0795977fe7192c4acdaf052f0e8464af57bc4bb59211271c5e61aaba2637b9c6",
+  "new_checkpoint_smoke": true,
+  "full_historical_500_molecule_audit": false,
+  "cuda_tested": false,
+  "load_seconds": 16.647035426999537,
+  "cpu_rng_preserved_on_load": true,
+  "random_map_fingerprints_match_reload": true,
+  "random_feature_sha256": {
+    "encoder.layer.0.attention.self.feature_map": "6545a0f985f7ffcf5f4ebc12e791e1f3fad436d4cd84069793317cbd22040586",
+    "encoder.layer.1.attention.self.feature_map": "2d33885fe207018adc734337847f8087f5caa7588586bbaff43671ab173a697f",
+    "encoder.layer.2.attention.self.feature_map": "05e8d8ae8db47755f5552174bae358e2b9f79c9a8ac78ae64e12b923fd94da92",
+    "encoder.layer.3.attention.self.feature_map": "fbcb52634f48be95a3b9f7af9f731ee146950ec98eac979ffc714f9060acdf16",
+    "encoder.layer.4.attention.self.feature_map": "ba1f54b563decaf8814f69b5e71369782208dc2d290aeeb01d3e2bb3465ea041",
+    "encoder.layer.5.attention.self.feature_map": "6030dfc6ed62d21b05b8008146eee3b071fd30c9daac9d86a6836981a908d3f9",
+    "encoder.layer.6.attention.self.feature_map": "0540c7aa942771a4cd17092168893723498ff2a9ec1b1d24805a8dbb86c9c9af",
+    "encoder.layer.7.attention.self.feature_map": "89b6eedf4b44bff45fd35d5d3c6b9a32eb28546608790b2dde129880511ec812",
+    "encoder.layer.8.attention.self.feature_map": "9c871c7ccf2dec3b942b5a8d093b5a39ded240f6041ce52ee7927693d9818270",
+    "encoder.layer.9.attention.self.feature_map": "1c9ce4dd244ce0d4e2a235079877c3cee00bdea9d9ce5b02577ba7871a66b001",
+    "encoder.layer.10.attention.self.feature_map": "a42dfcf0c43a8bd595b5864654b19c7555798ac6f702cbb5c83d413fd2127119",
+    "encoder.layer.11.attention.self.feature_map": "7a09028a64a46f4cc57a4d9dafdb6f712042519ed4d602a476c5f613318256e7"
+  },
+  "valid_rows": 5,
+  "output_shape": [
+    5,
+    768
+  ],
+  "checks": {
+    "batch_size_1": {
+      "rows": 5,
+      "compared_rows": 5,
+      "mask_equal": true,
+      "mask_mismatch_rows": [],
+      "atol": 0.0002,
+      "relative_l2_tol": 0.0001,
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "max_relative_l2": 0.0,
+      "min_cosine_similarity": 0.9999999999999998,
+      "zero_norm_pairs": 0,
+      "exceeded_rows": []
+    },
+    "reverse_input_order": {
+      "rows": 5,
+      "compared_rows": 5,
+      "mask_equal": true,
+      "mask_mismatch_rows": [],
+      "atol": 0.0002,
+      "relative_l2_tol": 0.0001,
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "max_relative_l2": 0.0,
+      "min_cosine_similarity": 0.9999999999999998,
+      "zero_norm_pairs": 0,
+      "exceeded_rows": []
+    },
+    "reload_same_checkpoint": {
+      "rows": 5,
+      "compared_rows": 5,
+      "mask_equal": true,
+      "mask_mismatch_rows": [],
+      "atol": 0.0002,
+      "relative_l2_tol": 0.0001,
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "max_relative_l2": 0.0,
+      "min_cosine_similarity": 0.9999999999999998,
+      "zero_norm_pairs": 0,
+      "exceeded_rows": []
+    }
+  },
+  "passed": true,
+  "status": "passed",
+  "total_seconds": 17.13900486700004,
+  "colo27_v2_extraction_equivalence": {
+    "source_sha256": "aa6301c7df054ef6ca61dc63e9ac6728f8db99a05547a69ac03d866c6a050cab",
+    "source_file": "Colo27 V2 vanilla_direct.py",
+    "execution": "original load_model and encode functions with CPU-only device adaptations",
+    "device_adaptations": [
+      "remove CUDA-availability gate",
+      "replace no-argument tensor/model .cuda() with .to(\"cpu\")",
+      "omit torch.cuda.synchronize()"
+    ],
+    "numerical_model_tokenizer_and_pooling_code_changed": false,
+    "comparison": {
+      "rows": 5,
+      "compared_rows": 5,
+      "mask_equal": true,
+      "mask_mismatch_rows": [],
+      "atol": 0.0002,
+      "relative_l2_tol": 0.0001,
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "max_relative_l2": 0.0,
+      "min_cosine_similarity": 0.9999999999999998,
+      "zero_norm_pairs": 0,
+      "exceeded_rows": []
+    }
+  },
+  "timing_scope": "load_seconds and total_seconds cover the initial checkpoint smoke; the original-source equivalence comparison was executed afterward"
+}
